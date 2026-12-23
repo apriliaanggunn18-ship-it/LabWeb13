@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff5fa;color:#493743}
+.topbar{background:#d94f91;color:white;padding:20px 5%;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:24px;font-weight:bold}.brand span{font-size:14px;font-weight:normal;margin-left:8px}
+.small{font-size:13px}.layout{display:flex;min-height:78vh;max-width:1200px;margin:25px auto;padding:0 18px;gap:22px}
+.sidebar{width:220px;background:#ffe1ef;padding:20px;border-radius:12px;height:max-content}
+.sidebar h3{margin-top:0;color:#a52f6b}.sidebar a{display:block;color:#713451;text-decoration:none;padding:11px;margin:5px 0;border-radius:7px}
+.sidebar a:hover{background:#f7b8d5}.content{flex:1;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 15px #eacbd9}
+h1,h2,h3{color:#a52f6b}.form-data{max-width:700px}.form-group{margin:15px 0}
+.form-group>label{display:block;font-weight:bold;margin-bottom:7px}
+input[type=text],input[type=email],input[type=password],input[type=date],select,textarea{width:100%;padding:11px;border:1px solid #e5a9c7;border-radius:7px;font:inherit}
+.choice{display:inline-block;margin:7px 12px 7px 0}.btn{background:#d94f91;color:white;border:0;padding:11px 18px;border-radius:7px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:#ad3470}.btn-danger{background:#bd3e62}.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:15px}th,td{padding:12px;border:1px solid #f0c7da;text-align:left}th{background:#ffe1ef}
+.alert{background:#ffe1ef;padding:12px;border-radius:7px;margin:12px 0}.footer{text-align:center;padding:18px;color:#8a5871;font-size:13px}
